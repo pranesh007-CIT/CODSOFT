@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BMW Car Showroom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <button id="darkModeBtn" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <img src="bmwlogo.jpg" alt="BMW logo placeholder" class="bmw-logo">
+        <span class="brand">BMW Showroom</span>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#cars">Cars</a>
+        <a href="#about">About</a>
+        <a href="#form">Test Drive</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="mobileNavBtn" class="mobile-nav-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-inner">
+        <h1 class="hero-title">Experience True Luxury</h1>
+        <p class="hero-sub">Explore the latest BMW models with unmatched performance, comfort, and innovation.</p>
+        <a class="btn" href="#cars">Explore Cars</a>
+      </div>
+    </section>
+
+    <section id="cars" class="cars-section">
+      <h2 class="section-title">Featured BMW Models</h2>
+
+      <div class="slider-wrap">
+        <button class="slide-btn left" id="prevBtn" aria-label="Previous">❮</button>
+
+        <div class="slider-viewport">
+          <div class="slider-track">
+            <article class="slide">
+              <img src="bmw5s.jpg" alt="BMW 330i">
+              <h3>BMW 5 series</h3>
+            </article>
+
+            <article class="slide">
+              <img src="bmwm4.jpg" alt="BMW M4">
+              <h3>BMW M4</h3>
+            </article>
+
+            <article class="slide">
+              <img src="bmwx7.jpg" alt="BMW X7">
+              <h3>BMW X7</h3>
+            </article>
+          </div>
+        </div>
+
+        <button class="slide-btn right" id="nextBtn" aria-label="Next">❯</button>
+      </div>
+
+      <div class="dots" id="dots"></div>
+    </section>
+
+    <section id="about" class="about">
+      <h2 class="section-title">About Our Showroom</h2>
+      <p class="about-text">
+        We bring you the finest BMW models with a seamless buying experience.
+        Our showroom offers top-notch services, genuine accessories and expert staff to guide you.
+      </p>
+    </section>
+
+    <section id="form" class="form-section">
+      <h2 class="section-title">Book a Test Drive</h2>
+
+      <form id="testForm" class="test-form" novalidate>
+        <div class="row">
+          <input type="text" id="name" placeholder="Full Name" required>
+          <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="row">
+          <input type="tel" id="phone" placeholder="Phone Number" required>
+          <select id="model" required>
+            <option value="">Select Car Model</option>
+            <option>BMW 5 series</option>
+            <option>BMW M4</option>
+            <option>BMW X7</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <button type="submit" class="btn">Submit</button>
+          <div id="formMsg" class="form-msg" aria-live="polite"></div>
+        </div>
+      </form>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <p>📍 Coimbatore, Tamil Nadu</p>
+      <p>📞 +91 98765 43210</p>
+      <p>📧 bmwshowroom@example.com</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 BMW Showroom — All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
