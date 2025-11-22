@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pranesh Suresh — Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+
+<body>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero" data-aos="fade-down">
+    <h2 class="portfolio-title">PORTFOLIO</h2>
+
+    <img src="profile.jpg" alt="Profile Photo" class="hero-photo">
+
+    <h1>Pranesh Suresh</h1>
+    <p>Full Stack Web Developer • CSE Student</p>
+</header>
+
+<div class="container">
+
+<section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate CSE student from CIT Coimbatore with strong skills 
+        in modern web development, UI/UX, and real-world project building.
+        I love building efficient systems and beautiful interfaces.
+    </p>
+</section>
+
+<section id="skills" data-aos="fade-up">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Python</li>
+        <li>SQL</li>
+        <li>Node.js</li>
+        <li>UI/UX</li>
+    </ul>
+</section>
+
+<section id="projects" data-aos="fade-up">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-img" 
+                style="background-image:url('fitness.jpg');">
+            </div>
+            <h3>Fitness & Workout Planner</h3>
+            <p>A complete fitness planner with calories, logs, and weekly insights.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-img" 
+                style="background-image:url('landslide.jpg');">
+            </div>
+            <h3>IoT Landslide Detection</h3>
+            <p>An IoT-based disaster prediction system using real-time climate data.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-img" 
+                style="background-image:url('portfolio.jpg');">
+            </div>
+            <h3>Portfolio Website</h3>
+            <p>This modern portfolio website built using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-img" 
+                style="background-image:url('taskkk.jpg');">
+            </div>
+            <h3>Task Manager App</h3>
+            <p>A productivity app with reminders, categories, and progress tracking.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="resume" data-aos="fade-up">
+    <h2>Resume</h2>
+    <a href="resume.pdf" class="btn" download>Download My Resume</a>
+</section>
+
+<section id="contact" data-aos="fade-up">
+    <h2>Contact</h2>
+    <p>Email: praneshsm007@gmail.com</p>
+    <p>Phone: +91 93604 28251</p>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2025 Pranesh Suresh • All Rights Reserved</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({ duration: 1000 });
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+
+</body>
+</html>
